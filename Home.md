@@ -84,7 +84,7 @@ Followed by the finishing cut, down to 4mm and lines at 0.25 mm:
 
 [[https://github.com/s7711/image2cnc/blob/main/wiki/finish-cut.gif|alt="x10 timelapse of finishing cut for tree of life in MDF"]]
 
-Finished:
+Finished 1 hour 38 minutes later:
 
 [[https://github.com/s7711/image2cnc/blob/main/wiki/finished_tree1.jpg|alt="Finished carved tree of life in MDF"]]
 
