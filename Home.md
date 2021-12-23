@@ -80,6 +80,15 @@ Here is a timelapse (x10) showing the rough, 2mm layer being cut:
 
 [[https://github.com/s7711/image2cnc/blob/main/wiki/rough-cut.gif|alt="x10 timelapse of rough cut for tree of life in MDF"]]
 
+Followed by the finishing cut, down to 4mm and lines at 0.25 mm:
+
+[[https://github.com/s7711/image2cnc/blob/main/wiki/finish-cut.gif|alt="x10 timelapse of finishing cut for tree of life in MDF"]]
+
+Another version in pine. The strong contrast in the pine can cause the carving to be less visible.
+
+[[https://github.com/s7711/image2cnc/blob/main/wiki/tree_in_pine.jpg|alt="Tree of life carved in pine"]]
+
+
 
 
 
