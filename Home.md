@@ -84,6 +84,8 @@ Followed by the finishing cut, down to 4mm and lines at 0.25 mm:
 
 [[https://github.com/s7711/image2cnc/blob/main/wiki/finish-cut.gif|alt="x10 timelapse of finishing cut for tree of life in MDF"]]
 
+Yes, I do wish I has set the Z0 higher. I suspect that the cold damp weather has warped by CNC bed slightly and/or I have something under the top of my wood and it isn't quite level.
+
 Another version in pine. The strong contrast in the pine can cause the carving to be less visible.
 
 [[https://github.com/s7711/image2cnc/blob/main/wiki/tree_in_pine.jpg|alt="Tree of life carved in pine"]]
