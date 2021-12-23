@@ -4,7 +4,7 @@ This page gives detailed instructions on how to use image2cnc with an example. Y
 
 * python 3 (see https://www.python.org/downloads/)
 * 3-axis CNC mill (like https://ooznest.co.uk/)
-* Small router bit
+* Small router bit (like [Europa tools 3133030200](https://gbrengineering.com/2mm-solid-carbide-ball-nosed-2-fluted-slot-drill-mill-europa-tool-3133030200-9491-p.asp))
 * a suitable image
 * a suitable piece of wood
 
