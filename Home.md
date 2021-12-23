@@ -96,7 +96,7 @@ Another version in pine. The strong contrast in the pine can cause the carving t
 
 [[https://github.com/s7711/image2cnc/blob/main/wiki/tree_in_pine.jpg|alt="Tree of life carved in pine"]]
 
-I have craved some really bit images to create carved doors, you will need a lot of patience.
+I have craved some really big images to create carved doors, you will need a lot of patience.
 
 Enjoy!
 
