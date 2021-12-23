@@ -51,7 +51,11 @@ These are the only parameters that need to be changed. Do not change any of the 
 
 [[https://github.com/s7711/image2cnc/blob/main/wiki/parameters_in_editor_2.png|alt="Final parameters in editor"]]
 
-Save the file. Next run the python program.
+Save the file. Next run the python program. Open a command window or terminal and change directory to your Carve1 folder. Execute the command **python image2cnc-va.py**. The full list of commands I used is shown in the image below:
+
+[[https://github.com/s7711/image2cnc/blob/main/wiki/run_command.png|alt="List of commands to copy the files and run image2cnc in this example"]]
+
+
 
 
 
