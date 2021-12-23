@@ -55,7 +55,18 @@ Save the file. Next run the python program. Open a command window or terminal an
 
 [[https://github.com/s7711/image2cnc/blob/main/wiki/run_command.png|alt="List of commands to copy the files and run image2cnc in this example"]]
 
+You should have two new files:
 
+* **img.nc** is the generated g-code
+* **img-compensated.jpg** is how **img.jpg** was changed by blurring and depth compensation
+
+Open **img-compensated.jpg** and check that it is what you expect. I usually find it to be disappointingly blurry, but that's what happens when you use a 2 mm too to carve every 0.25 mm! For this example the compensated image I got is:
+
+[[https://github.com/s7711/image2cnc/blob/main/wiki/tree_of_life_compensated.jpg|alt="Tree of life blurred and compensated for depth"]]
+
+You should also check your gcode using a gcode viewer, like http://jherrm.com/gcode-viewer/. Open the web page and drag **img.nc** into the page. This viewer does struggle (especially on a Raspberry Pi) with large gcode files.Go to gcodeIndex at the top-right of the page; click and drag to view more or less of the gcode. The viewer is shown in the image below:
+
+[[https://github.com/s7711/image2cnc/blob/main/wiki/tree_of_life_gcode.png|alt="Example gcode view"]]
 
 
 
