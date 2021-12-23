@@ -86,9 +86,9 @@ Followed by the finishing cut, down to 4mm and lines at 0.25 mm:
 
 Finished:
 
-[[https://github.com/s7711/image2cnc/blob/main/wiki/finished_tree1.jpg|alt="Finished carved tree of life in MDF"]
+[[https://github.com/s7711/image2cnc/blob/main/wiki/finished_tree1.jpg|alt="Finished carved tree of life in MDF"]]
 
-[[https://github.com/s7711/image2cnc/blob/main/wiki/finished_tree2.jpg|alt="Finished carved tree of life in MDF"]
+[[https://github.com/s7711/image2cnc/blob/main/wiki/finished_tree2.jpg|alt="Finished carved tree of life in MDF"]]
 
 Yes, I do wish I has set the Z0 higher. I suspect that the cold damp weather has warped by CNC bed slightly and/or I have something under the top of my wood and it isn't quite level.
 
