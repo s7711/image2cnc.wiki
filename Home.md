@@ -68,7 +68,17 @@ You should also check your gcode using a gcode viewer, like http://jherrm.com/gc
 
 [[https://github.com/s7711/image2cnc/blob/main/wiki/tree_of_life_gcode.png|alt="Example gcode view"]]
 
-Finally it is time to start cutting.
+Finally it is time to start cutting. Here is the cutter that I used:
+
+[[https://github.com/s7711/image2cnc/blob/main/wiki/Ball_end_cutter_2mm.jpg|alt="2mm ball end cutter"]]
+
+The work co-ordinate origin/zero is set at the bottom left so that the image will be carved centred on the woodwork. The paper is used to set the zero on the wood.
+
+[[https://github.com/s7711/image2cnc/blob/main/wiki/set_work_zero.jpg|alt="Set work co-ordinates zero"]]
+
+Then the rough 2 mm depth cut starts, with each y-line spaced at 1 mm.
+
+[[https://github.com/s7711/image2cnc/blob/main/wiki/rough_tree_in_mdf.jpg|alt="Rough 2mm cut of tree of life in mdf"]]
 
 
 
