@@ -82,7 +82,9 @@ Then the rough 2 mm depth cut starts, with each y-line spaced at 1 mm.
 
 Here is a timelapse (x10) showing the rough, 2mm layer being cut:
 
-[[https://github.com/s7711/image2cnc/blob/main/wiki/rough-cut.mp4|alt="x10 timelapse of rough cut for tree of life in MDF"]]
+[[https://github.com/s7711/image2cnc/blob/main/wiki/rough-cut.gif|alt="x10 timelapse of rough cut for tree of life in MDF"]]
+
+
 
 
 
