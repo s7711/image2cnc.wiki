@@ -68,7 +68,7 @@ You should also check your gcode using a gcode viewer, like http://jherrm.com/gc
 
 [[https://github.com/s7711/image2cnc/blob/main/wiki/tree_of_life_gcode.png|alt="Example gcode view"]]
 
-
+Finally it is time to start cutting.
 
 
 
